@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#e2eef2"/>
+<rect x="28" y="24" width="1384" height="72" rx="20" fill="#ffffff"/>
+<circle cx="60" cy="60" r="14" fill="#0e7490"/>
+<text x="86" y="66" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="20" font-weight="700" text-anchor="start">Boldbarn  ·  Garage Marketing</text>
+<text x="1380" y="66" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="end">Nairobi</text>
+<rect x="28" y="116" width="430" height="250" rx="24" fill="#0e7490"/>
+<text x="52" y="160" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Jobs in the bay</text>
+<text x="52" y="214" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="40" font-weight="700" text-anchor="start">KSh6,180</text>
+<text x="52" y="260" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="500" text-anchor="start">KES</text>
+<text x="52" y="320" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">VAT 16%</text>
+<rect x="474" y="116" width="450" height="250" rx="24" fill="#ffffff"/>
+<text x="498" y="156" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="650" text-anchor="start">This week</text>
+<rect x="498.0" y="249.41052631578947" width="43.25" height="80.58947368421053" rx="6" fill="#62a5b7"/>
+<rect x="549.25" y="198.0" width="43.25" height="132.0" rx="6" fill="#62a5b7"/>
+<rect x="600.5" y="241.07368421052632" width="43.25" height="88.92631578947368" rx="6" fill="#62a5b7"/>
+<rect x="651.75" y="284.14736842105265" width="43.25" height="45.852631578947374" rx="6" fill="#62a5b7"/>
+<rect x="703.0" y="232.73684210526318" width="43.25" height="97.26315789473684" rx="6" fill="#62a5b7"/>
+<rect x="754.25" y="275.8105263157895" width="43.25" height="54.189473684210526" rx="6" fill="#62a5b7"/>
+<rect x="805.5" y="224.39999999999998" width="43.25" height="105.60000000000001" rx="6" fill="#62a5b7"/>
+<rect x="856.75" y="267.4736842105263" width="43.25" height="62.52631578947368" rx="6" fill="#0e7490"/>
+<rect x="940" y="116" width="472" height="250" rx="24" fill="#ffffff"/>
+<text x="964" y="156" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Open estimates</text>
+<text x="964" y="210" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="48" font-weight="700" text-anchor="start">64</text>
+<text x="964" y="260" fill="#0e7490" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">In bay</text>
+<text x="964" y="300" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">4 on shift in Nairobi</text>
+<rect x="28" y="386" width="700" height="486" rx="24" fill="#ffffff"/>
+<text x="52" y="422" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Job card</text>
+<rect x="52" y="450" width="652" height="44" rx="10" fill="#ffffff"/>
+<circle cx="74" cy="472" r="8" fill="#0e7490"/>
+<text x="94" y="470" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Amara Mwangi</text>
+<text x="94" y="486" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">In bay · Nairobi</text>
+<text x="686" y="477" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">KSh194</text>
+<rect x="52" y="502" width="652" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="74" cy="524" r="8" fill="#bcd8e0"/>
+<text x="94" y="522" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Chika Okeke</text>
+<text x="94" y="538" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Waiting parts · Nairobi</text>
+<text x="686" y="529" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">KSh218</text>
+<rect x="52" y="554" width="652" height="44" rx="10" fill="#ffffff"/>
+<circle cx="74" cy="576" r="8" fill="#bcd8e0"/>
+<text x="94" y="574" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Kwame Mwangi</text>
+<text x="94" y="590" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Ready · Nairobi</text>
+<text x="686" y="581" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">KSh242</text>
+<rect x="52" y="606" width="652" height="44" rx="10" fill="#f5f7fb"/>
+<circle cx="74" cy="628" r="8" fill="#bcd8e0"/>
+<text x="94" y="626" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Amina Okeke</text>
+<text x="94" y="642" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="500" text-anchor="start">Quoted · Nairobi</text>
+<text x="686" y="633" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="end">KSh266</text>
+<rect x="744" y="386" width="668" height="230" rx="24" fill="#ffffff"/>
+<text x="768" y="424" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="start">Books on this desk</text>
+<rect x="1040" y="456" width="210" height="8" rx="4" fill="#0e7490"/>
+<text x="768" y="468" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Job card</text>
+<rect x="1040" y="478" width="140" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="490" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Account</text>
+<rect x="1040" y="500" width="70" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="512" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Reference</text>
+<rect x="1040" y="522" width="224" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="534" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Station</text>
+<rect x="1040" y="544" width="154" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="556" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Supplier SKU</text>
+<rect x="1040" y="566" width="84" height="8" rx="4" fill="#bcd8e0"/>
+<text x="768" y="578" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="600" text-anchor="start">Location</text>
+<rect x="744" y="632" width="668" height="240" rx="24" fill="#0b3b4e"/>
+<text x="768" y="676" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Reference</text>
+<text x="768" y="720" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Imani Mwangi</text>
+<text x="1360" y="720" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">KSh216</text>
+<text x="768" y="752" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Thabo Okeke</text>
+<text x="1360" y="752" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">KSh240</text>
+<text x="768" y="784" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Nia Mwangi</text>
+<text x="1360" y="784" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">KSh264</text>
+<text x="768" y="816" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" text-anchor="start">Sefu Okeke</text>
+<text x="1360" y="816" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="700" text-anchor="end">KSh288</text>
+</svg>
